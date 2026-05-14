@@ -1,0 +1,12 @@
+[
+    {
+        "timestamp": "2026-05-14T11:52:55.908529",
+        "step": "Validacion de Username",
+        "selector": "//p[normalize-space()='DIANA CHICAIZA']",
+        "expected": "DIANA CHICAIZA",
+        "actual": "DIANA CHICAIZA",
+        "status": "PASS",
+        "screenshot": "data/screenshots/Validacion_de_Username_20260514_115255.png",
+        "error": null
+    }
+]

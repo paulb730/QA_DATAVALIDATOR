@@ -1,0 +1,5 @@
+dash==2.14.0
+plotly==5.18.0
+playwright==1.40.0
+pytest-playwright==0.4.3
+pandas==2.1.4
